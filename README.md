@@ -10,7 +10,7 @@
   <img src="https://komarev.com/ghpvc/?username=InsightRobin&label=Profile%20views&color=blueviolet&style=flat" alt="Profile views" />
 </p>
 
-Computer Science Student @ Canterbury Christ Church University 🇬🇧 | Building data pipelines & ML models | Passionate about turning raw data into real-world insight 💡 | Interested in Cybersecurity 🔐
+Computer Science Student @ Canterbury Christ Church University (UK) | Building data pipelines & ML models | Passionate about turning raw data into real-world insight 💡 | Interested in Cybersecurity 🔐
 
 - 🌱 I'm currently learning **Python, SQL, Pandas, Machine Learning**
 - 💻 All of my projects are available at [github](https://github.com/InsightRobin)

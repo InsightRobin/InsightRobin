@@ -4,24 +4,24 @@
 
 ## About Me
 
-<h3 align="center">📊 Aspiring Data Engineer | 🤖 Machine Learning Enthusiast</h3>
+<h3 align="center"> Aspiring Data Engineer |  Machine Learning Enthusiast</h3>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=InsightRobin&label=Profile%20views&color=blueviolet&style=flat" alt="Profile views" />
 </p>
 
-Computer Science Student @ Canterbury Christ Church University (UK) | Building data pipelines & ML models | Passionate about turning raw data into real-world insight 💡 | Interested in Cybersecurity 🔐
+Computer Science Student @ Canterbury Christ Church University (UK) | Building data pipelines & ML models | Passionate about turning raw data into real-world insight  | Interested in Cybersecurity 
 
-- 🌱 I'm currently learning **Python, SQL, Pandas, Machine Learning**
-- 💻 All of my projects are available at [github](https://github.com/InsightRobin)
-- 📊 Ask me about **Data, Python, C#**
-- 🤝 I'm looking to collaborate on real-world projects through **placements & internships**
-- 📫 How to reach me: **miahr3981@gmail.com**
-- ⚡ Fun fact: I write code by day and cook at KFC by night 🍗
+-  I'm currently learning **Python, SQL, Pandas, Machine Learning**
+-  All of my projects are available at [github](https://github.com/InsightRobin)
+-  Ask me about **Data, Python, C#**
+-  I'm looking to collaborate on real-world projects through **placements & internships**
+-  How to reach me: **miahr3981@gmail.com**
+-  Fun fact: I write code by day and cook at KFC by night 
 
 ---
 
-## 🛠️ Languages and Tools
+##  Languages and Tools
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
@@ -38,7 +38,7 @@ Computer Science Student @ Canterbury Christ Church University (UK) | Building d
 
 ---
 
-## ⚙️ GitHub Analytics
+##  GitHub Analytics
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Robin%20Miah&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Data%20Engineering%20%7C%20Machine%20Learning&descAlignY=58&descSize=18" />
 </p>
@@ -67,13 +67,13 @@ I'm a **Computer Science student at Canterbury Christ Church University, UK**, p
 - 🔐 Also interested in **Cybersecurity**
 - 🤝 Looking for **placements & internships** to work on real projects
 - 📫 Reach me: **miahr3981@gmail.com**
-- ⚡ Fun fact: I write code by day and cook at KFC by night 🍗
+- ⚡ Fun fact: I write code by day and cook at KFC by night 
 
 <br clear="right"/>
 
 ---
 
-## 🛠️ Languages & Tools
+##  Languages & Tools
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python,cs,mysql,git,github,vscode,pycharm,linux&perline=8" />
@@ -88,7 +88,7 @@ I'm a **Computer Science student at Canterbury Christ Church University, UK**, p
 
 ---
 
-## 🤝 Connect With Me
+##  Connect With Me
 
 <p align="center">
   <a href="mailto:miahr3981@gmail.com"><img src="https://img.shields.io/badge/miahr3981@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
@@ -101,6 +101,6 @@ I'm a **Computer Science student at Canterbury Christ Church University, UK**, p
 </p>
 ---
 
-## 🤝 Connect with me
+## Connect with me
 
 [![Gmail](https://img.shields.io/badge/miahr3981@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:miahr3981@gmail.com)
